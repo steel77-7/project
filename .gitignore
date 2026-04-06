@@ -1,0 +1,191 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Build outputs
+dist
+dist-ssr
+*.local
+build/
+out/
+.next/
+.nuxt/
+.cache/
+.parcel-cache
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+
+# IDE and Editor files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+*~
+.vim/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+*.egg-info/
+.installed.cfg
+*.egg
+*.manifest
+*.spec
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Test directories and files
+test/
+tests/
+__tests__/
+*.test.js
+*.test.ts
+*.test.tsx
+*.test.py
+*.spec.js
+*.spec.ts
+*.spec.tsx
+*.spec.py
+cypress/
+cypress.json
+playwright.config.ts
+jest.config.js
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
+
+# Documentation build
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# Misc
+.eslintcache
+.stylelintcache
+.prettiercache
+.npm
+.yarn-integrity
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.pnp.*
+.lock-wscript
+
+# Project specific
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+backend/.env
+backend/__pycache__/
+backend/**/__pycache__/
+backend/venv/
+backend/.venv/
+backend/.pytest_cache/
+backend/alembic/versions/*.pyc
+
+frontend/.env
+frontend/.env.local
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.cache/
+frontend/coverage/
+
+# Large binary files
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.pptx
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.iso
+*.exe
+*.dmg
+*.pkg
+*.deb
+*.rpm
+
+# Media files (if not needed in repo)
+*.mp3
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.wav
+*.ogg

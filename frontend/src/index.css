@@ -1,0 +1,179 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* StAIchology Design System - Dark Theme with Purple/Lavender Accents */
+
+@layer base {
+  :root {
+    --background: 270 20% 6%;
+    --foreground: 214 32% 91%;
+
+    --card: 270 18% 11%;
+    --card-foreground: 214 32% 91%;
+
+    --popover: 270 18% 11%;
+    --popover-foreground: 214 32% 91%;
+
+    --primary: 263 70% 76%;
+    --primary-foreground: 270 20% 6%;
+
+    --secondary: 263 70% 50%;
+    --secondary-foreground: 214 32% 91%;
+
+    --muted: 270 15% 18%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 263 70% 50%;
+    --accent-foreground: 214 32% 91%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 270 15% 20%;
+    --input: 270 15% 18%;
+    --ring: 263 70% 76%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens for StAIchology */
+    --surface: 270 18% 14%;
+    --surface-hover: 270 18% 18%;
+    --lavender: 263 70% 76%;
+    --lavender-glow: 263 70% 60%;
+    --study-accent: 263 70% 76%;
+    --wellbeing-accent: 326 70% 72%;
+
+    --sidebar-background: 270 18% 8%;
+    --sidebar-foreground: 214 32% 91%;
+    --sidebar-primary: 263 70% 76%;
+    --sidebar-primary-foreground: 270 20% 6%;
+    --sidebar-accent: 270 15% 18%;
+    --sidebar-accent-foreground: 214 32% 91%;
+    --sidebar-border: 270 15% 20%;
+    --sidebar-ring: 263 70% 76%;
+  }
+
+  .dark {
+    --background: 270 20% 6%;
+    --foreground: 214 32% 91%;
+
+    --card: 270 18% 11%;
+    --card-foreground: 214 32% 91%;
+
+    --popover: 270 18% 11%;
+    --popover-foreground: 214 32% 91%;
+
+    --primary: 263 70% 76%;
+    --primary-foreground: 270 20% 6%;
+
+    --secondary: 263 70% 50%;
+    --secondary-foreground: 214 32% 91%;
+
+    --muted: 270 15% 18%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 263 70% 50%;
+    --accent-foreground: 214 32% 91%;
+
+    --destructive: 0 62% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 270 15% 20%;
+    --input: 270 15% 18%;
+    --ring: 263 70% 76%;
+
+    --sidebar-background: 270 18% 8%;
+    --sidebar-foreground: 214 32% 91%;
+    --sidebar-primary: 263 70% 76%;
+    --sidebar-primary-foreground: 270 20% 6%;
+    --sidebar-accent: 270 15% 18%;
+    --sidebar-accent-foreground: 214 32% 91%;
+    --sidebar-border: 270 15% 20%;
+    --sidebar-ring: 263 70% 76%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply dark;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Custom scrollbar for dark theme */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--background));
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--muted));
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground));
+  }
+}
+
+/* Tiptap Editor Styles */
+.tiptap {
+  @apply outline-none min-h-[200px] p-4;
+}
+
+.tiptap p.is-editor-empty:first-child::before {
+  @apply text-muted-foreground pointer-events-none float-left h-0;
+  content: attr(data-placeholder);
+}
+
+.tiptap h1 {
+  @apply text-2xl font-bold mb-4;
+}
+
+.tiptap h2 {
+  @apply text-xl font-semibold mb-3;
+}
+
+.tiptap h3 {
+  @apply text-lg font-medium mb-2;
+}
+
+.tiptap ul {
+  @apply list-disc list-inside mb-4;
+}
+
+.tiptap ol {
+  @apply list-decimal list-inside mb-4;
+}
+
+.tiptap code {
+  @apply bg-muted px-1.5 py-0.5 rounded text-sm font-mono;
+}
+
+.tiptap pre {
+  @apply bg-muted p-4 rounded-lg mb-4 overflow-x-auto;
+}
+
+.tiptap pre code {
+  @apply bg-transparent p-0;
+}
+
+.tiptap blockquote {
+  @apply border-l-4 border-primary pl-4 italic my-4;
+}
+
+.tiptap a {
+  @apply text-primary underline underline-offset-2;
+}
